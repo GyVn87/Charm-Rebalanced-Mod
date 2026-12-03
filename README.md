@@ -19,9 +19,8 @@
 # Changes
 ## Stalwart Shell
 - Notch cost: 2 => 1
-- Invincibility duration: 1.75s => 2s
-- While invincible, all damage dealt is reduced to 25%
-- During invincibility, player cannot Focus.
+- No longer increases invincibility duration
+- Knight no longer takes knockback when being hit
 
 ***The core concept is great, and I want to retain it. The main issue is that players can take advantage of this charm for facetanking bosses, which makes the fight not healthy. Because of that, I have to add a damage penalty to prevent brainless spamming.***
 ## Soul Catcher
@@ -39,21 +38,19 @@
 - Soul gain for Main Vessel: 8 => 4
 - Soul gain for reserve Soul Vessels: 6 => 3
 - Hitting enemies with spells now inflicts "Eater Curse" debuff on them for 3 seconds. 
-- Striking a cursed enemy with the Nail removes the effect and Knight yields double the total Soul of that hit
+- Striking a cursed enemy with the Nail removes the effect and Knight yields 150% the total Soul of that hit
 
 ***The original 4-notch cost is extremely high and I don't really find the benefits worth it. This rework also makes the charm unique, rather than a more expensive version of Soul Catcher***
 ## Dashmaster
-- Notch cost: 2 => 1
-- Players can now Down Dash at any time
-- Executing a Down Dash now fully recharges Dash cooldown immediately, even in mid-air
+- Reduces Shadow Dash cooldown by 20%
+- Players can now freely execute Down Dash in mid-air 
+- Executing a Down Dash now fully recharges Dash cooldown immediately
 
 ***This charm has been overshadowed too much by Sharp Shadow. It certainly needs a buff to be relevant in the game.***
 ## Sprintmaster
-- Run speed increase: 20% => 30%
+- Run speed increase: 20% => 25%
 - Speed increase also APPLIES WHILE IN MID-AIR.
 - Increases swim speed by 100%
-- Synergy with Dashmaster:
-  - Run speed increase: 37% => 40%
 
 ***I have always felt so slow when jumping with this charm equipped. The aerial speed buff will completely fix that issue.***
 ## Grubsong
@@ -64,30 +61,12 @@
 
 ***Grubsong is a little too good in the early game, so a slight nerf is necessary. However, by introducing damage scaling, it remains viable in later stages, especially against bosses that deal 2 or more damage***
 ## Grubberfly's Elegy
-- Now works properly in Pantheons with Shell Binding
-- No longer loses its effect when not at full masks. Instead, the higher your current health is, the higher the beam damage is.
-- The damage formula:    $Beam Damage = (\frac{currentMasks - 1}{maximumMasks + 1})^2 * nailDamage$
-- In Pantheon with Shell Binding, the damage is multiplied by 1.5x.
-- Doesn't fire beam when the damage is lower than 1.
-- Beams no longer stagger bosses
+- No longer loses its effect when not at full masks. Instead, the lower your current health is, the lower the beam range is.
+- The range formula:    $BeamRange = (\frac{currentMasks}{maximumMasks})^2$
+- Beam damage: 50% => 60% of Nail damage
+- Beam damage now can be boosted if Strength is equipped
 - The bearer gains 4 Soul on each beam hit, +1 Soul with Soul Catcher equipped, +2 Soul with Soul Eater equipped
-- 4 maximum masks (with Shell Binding)
-
-| Health  | 4     |  3    |
-| ------- | ----  |----   |
-| Damage  | 54%  |  24%  |
-
-- 9 maximum masks
-
-| Health  | 9   |  8  |  7  | 6   |  5 |  4 |
-| ------- |---- |---- |---- |---- |----|----|
-| Damage  | 64%  | 49%  |  36%  |  25%  |  16% |  9%  |
-
-- 11 maximum masks
-
-| Health  | 11   |  10  | 9     |  8   |  7 |
-| ------- |----- | ---- |-----  |----  |----   |
-| Damage  | 70%  |  56% |  44%  |  34% |  25% |
+- Now works properly in Pantheons with Shell Binding
 
 ***I really love the idea of firing beam with your nail. But I just hate when it becomes completely useless the moment I take a single hit. This rework still incentivizes players to maintain their health as high as possible while not punishing casual players too much.***
 ## Greed
@@ -103,7 +82,7 @@
 ***This charm undeniably needs a nerf. A flat 50% increase in damage is purely evil.***
 ## Heavy Blow
 - No longer increases knockback
-- Increases Nail Art damage by 20%
+- Increases Nail Art damage by 15%
 - Hits from Great Slash and Dash Slash now count as 3 hits to stagger a boss
 
 ***The increased knockback is completely counterproductive when you want to strike your enemies as rapidly as possible. This charm certainly needs a rework.***
@@ -192,14 +171,13 @@
 ***The high cost makes it hard to fit well into various builds. With the new mechanic, it can fairly compete with other healing charms like Heart, Joni's Blessing, rather than a simple upgrade to Lifeblood Heart.***
 ## Joni's Blessing
 - Notch cost: 4 => 2
-- Max health increase: 40% => 50%
 
 ***At this point, I really wonder why all Lifeblood-related charms are so weird***
 ## Hiveblood
-- Notch cost: 4 => 3
+- Notch cost: 4 => 2
 - Focus no longer interrupts regeneration
 - Synergy with Joni's Blessing:
-  - Recovery time: 20s => 10s
+  - Recovery time: 20s => 15s
 
 ***Despite being one of my favorite charms, I would say its original cost makes many people hesitant to use it. In addition, the quality-of-life change makes it far less annoying to use this charm.***
 ## Spore Shroom
@@ -250,7 +228,9 @@
 
 ***To put it simple, I hate RNG-based mechanics***
 ## Kingsoul:
-- Notch cost: 5 => 2
+- Notch cost: 5 => 1
+- Gives Knight 3 Soul every 1 second
+- Knight stops gaining Soul if he has 30 Soul or more
 - Can now be equipped even after player obtains Voidheart
 
 ***5 notch slots is crazy, not gonna lie***
