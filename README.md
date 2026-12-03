@@ -116,7 +116,6 @@
 
 ***Because... why not?***
 ## Fury Of The Fallen
-- Notch cost: 2 => 3
 - No longer can only be activated at a single mask.
 - Instead, the lower your current health is, the higher the damage is.
 - The damage increase formula: $Damage Increase = (\frac{currentMasks - maximumMasks}{maximumMasks + 1})^2$

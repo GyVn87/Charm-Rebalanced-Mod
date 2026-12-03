@@ -4,7 +4,6 @@ namespace TuyenTuyenTuyen.Charms {
     internal static class NewCharmCosts {
         private static readonly Dictionary<string, int> charmCosts = new() {
             {"charmCost_4", 1},
-            {"charmCost_6", 3},
             {"charmCost_8", 1},
             {"charmCost_9", 2},
             {"charmCost_11", 2},
