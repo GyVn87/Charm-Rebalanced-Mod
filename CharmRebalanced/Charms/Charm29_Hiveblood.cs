@@ -4,6 +4,7 @@ using UnityEngine;
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm29_Hiveblood {
         private static readonly float newRecoverTime = 5f;
+        private static readonly float newRecoverTimeBlue = 7.5f;
 
         private static GameObject? recoveryBlob = null;
 
@@ -19,8 +20,11 @@ namespace TuyenTuyenTuyen.Charms {
 
         private static void OnFindChild_OnEnter(On.HutongGames.PlayMaker.Actions.FindChild.orig_OnEnter orig, HutongGames.PlayMaker.Actions.FindChild self) {
             orig(self);
-            if ((self.Owner.name == "Health" && self.Fsm.Name == "Hive Health Regen" && self.State.Name == "Init") || (self.Fsm.Name == "blue_health_display" && self.State.Name == "Init"))
+            if (self.Owner.name == "Health" && self.Fsm.Name == "Hive Health Regen" && self.State.Name == "Init")
                 self.Fsm.Variables.GetFsmFloat("Recover Time").Value = newRecoverTime;
+            else if (self.Fsm.Name == "blue_health_display" && self.State.Name == "Init")
+                self.Fsm.Variables.GetFsmFloat("Recover Time").Value = newRecoverTimeBlue;
+
         }
 
         private static void OnFsmProcessEvent(On.HutongGames.PlayMaker.Fsm.orig_ProcessEvent orig, HutongGames.PlayMaker.Fsm self, HutongGames.PlayMaker.FsmEvent fsmEvent, HutongGames.PlayMaker.FsmEventData eventData) {

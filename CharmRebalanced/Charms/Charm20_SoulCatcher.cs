@@ -1,7 +1,7 @@
 ﻿namespace TuyenTuyenTuyen.Charms {
     internal static class Charm20_SoulCatcher {
-        private static readonly int soulCharge = 2;
-        private static readonly int soulReserve = 2;
+        internal static readonly int soulCharge = 2;
+        internal static readonly int soulReserve = 2;
 
         internal static void Load() {
             ModHooks.SoulGainHook += OnSoulGain;

@@ -2,7 +2,7 @@
 
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm27_JoniBlessing {
-        private static readonly float masksIncreases = 1.5f;
+        private static readonly float masksIncreases = 1.4f;
 
         internal static void Load() {
             ModHooks.CharmUpdateHook += OnCharmUpdate;

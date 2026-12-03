@@ -3,7 +3,7 @@
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm15_HeavyBlow {
         private static readonly int stunHit = 3;
-        private static readonly float nailArtDamageIncrease = 1.2f;
+        private static readonly float nailArtDamageIncrease = 1.15f;
 
         internal static void Load() {
             On.HutongGames.PlayMaker.Actions.PlayerDataBoolTest.OnEnter += OnPlayerDataBoolTest_OnEnter;
