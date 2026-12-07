@@ -2,7 +2,7 @@
 
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm17_SporeShroom {
-        private static readonly float sporeDamageMultiplier = 3f; // to Nail damage
+        private static readonly float sporeDamageMultiplier = 2.5f; // to Nail damage
 
         private static readonly float sporeDuration = 4.1f; // don't change this
 

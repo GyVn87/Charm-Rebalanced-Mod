@@ -1,4 +1,5 @@
 ﻿using HutongGames.PlayMaker;
+using System.Collections;
 
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm37_Sprintmaster {
@@ -15,11 +16,13 @@ namespace TuyenTuyenTuyen.Charms {
         internal static void Load() {
             ModHooks.CharmUpdateHook += OnCharmUpdate;
             On.HutongGames.PlayMaker.Fsm.ProcessEvent += OnFsmProcessEvent;
+            On.HeroController.EnterScene += OnHeroController_EnterScene;
         }
 
         internal static void Unload() {
             ModHooks.CharmUpdateHook -= OnCharmUpdate;
             On.HutongGames.PlayMaker.Fsm.ProcessEvent -= OnFsmProcessEvent;
+            On.HeroController.EnterScene -= OnHeroController_EnterScene;
         }
 
         private static void OnCharmUpdate(PlayerData data, HeroController controller) {
@@ -50,6 +53,12 @@ namespace TuyenTuyenTuyen.Charms {
                 swimSpeedFsm.Value = swimSpeedBase;
                 swimSpeedNegFsm.Value = -swimSpeedBase;
             }
+        }
+
+        private static IEnumerator OnHeroController_EnterScene(On.HeroController.orig_EnterScene orig, global::HeroController self, global::TransitionPoint enterGate, float delayBeforeEnter) {
+            self.RUN_SPEED = runSpeed;
+            yield return orig(self, enterGate, delayBeforeEnter);
+            OnCharmUpdate(PlayerData.instance, self);
         }
     }
 }

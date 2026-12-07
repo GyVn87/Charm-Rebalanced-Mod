@@ -62,10 +62,8 @@ namespace TuyenTuyenTuyen {
             Charm22_GlowingWomb.Load();
             Charm24_Greed.Load();
             Charm25_Strength.Load();
-            Charm26_NailmasterGlory.Load();
             Charm27_JoniBlessing.Load();
             Charm29_Hiveblood.Load();
-            Charm30_DreamWielder.Load();
             Charm32_QuickSlash.Load();
             Charm34_DeepFocus.Load();
             Charm35_GrubberflyElegy.Load();
@@ -109,10 +107,8 @@ namespace TuyenTuyenTuyen {
             Charm22_GlowingWomb.Unload();
             Charm24_Greed.Unload();
             Charm25_Strength.Unload();
-            Charm26_NailmasterGlory.Unload();
             Charm27_JoniBlessing.Unload();
             Charm29_Hiveblood.Unload();
-            Charm30_DreamWielder.Unload();
             Charm32_QuickSlash.Unload();
             Charm34_DeepFocus.Unload();
             Charm35_GrubberflyElegy.Unload();
