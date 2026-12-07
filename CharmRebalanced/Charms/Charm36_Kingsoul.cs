@@ -4,8 +4,8 @@ using UnityEngine;
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm36_Kingsoul {
         private static readonly float soulGainRate = 1f;
-        private static readonly int soulGain = 3;
-        private static readonly int soulLimiter = 30;
+        private static readonly int soulGain = 4;
+        private static readonly int soulLimiter = 32;
 
         internal static void Load() {
             On.HutongGames.PlayMaker.Actions.Wait.OnEnter += OnWait_OnEnter;

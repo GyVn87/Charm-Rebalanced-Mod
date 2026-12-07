@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace TuyenTuyenTuyen.Charms {
     internal static class Charm12_ThornsOfAgony {
-        private static readonly float thornDamageMutiplier = 1f;
+        private static readonly float thornDamageMutiplier = 1.25f;
 
         private static GameObject? thornHit = null;
              
